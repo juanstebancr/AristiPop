@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #E9D2AF;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+}
+
+/* Barra superior */
+.top-bar {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #7B593B;
+  padding: 15px 0;
+  width: 100%;
+}
+
+.top-btn {
+  background-color: #7B593B;
+  border: none;
+  padding: 15px 20px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  border-radius: 5px;
+  font-size: 16px;
+  color: white;
+}
+
+.top-btn img {
+  width: 40px;
+  height: 40px;
+}
+
+.top-btn:hover {
+  background-color: #7b593bee;
+}
+
+/* Barra "Productos Recomendados" */
+.recommended-bar {
+  background-color: #7B593B;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: -10px; 
+}
+
+.recommended-bar h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+/* Contenedor de contenido */
+.content {
+  padding: 10px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.product {
+  background-color: #E9D2AF;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  align-items: center;
+  padding: 10px;
+  gap: 10px;
+}
+
+
+.product img {
+  width: 0px;     
+  height: 20px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-text {
+  flex: 1;
+  text-align: left;
+  width:10px;
+}
+
+.product h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+  font-family: 'Arial Black', sans-serif;
+}
+
+.product .price {
+  font-size: 14px;
+  color: #7B593B;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.product .rating {
+  font-size: 13px;
+  color: #7b593bee;
+  margin-bottom: 4px;
+}
+
+.product p {
+  font-size: 12px;
+  color: #333;
+}
+
+/* Barra inferior */
+.bottom-bar {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #7B593B;
+  padding: 15px 0;
+  width: 100%;
+}
+
+.bottom-btn {
+  background-color: #7B593B;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+  font-size: 14px;
+  color: white;
+}
+
+.bottom-btn img {
+  width: 40px;
+  height: 40px;
+}
+
+.bottom-btn:hover {
+  background-color: #7B593B;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .product {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .product img {
+    width: 100%;
+    height: auto;
+  }
+
+  .product-text {
+    width: 100%;
+  }
+
+  .top-btn, .bottom-btn {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .top-btn img, .bottom-btn img {
+    width: 40px; 
+    height: 40px;
+  }
+
+  .text-button {
+    text-decoration: none; 
+  }
+  .sidebar {
+    position: fixed;
+    top: 0;
+    right: -270px;
+    width: 270px;
+    height: calc(100% - 95px); 
+    background-color: #7B593B;
+    color: white;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    box-shadow: -3px 0 8px rgba(0,0,0,0.3);
+    transition: right 0.3s ease;
+    z-index: 1000;
+    overflow-y: auto;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+  }
+  
+  .sidebar.open {
+    right: 0;
+  }
+  
+  .sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 10px;
+  }
+  
+  .sidebar-profile {
+    width: 65px;   
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .sidebar-header h3 {
+    font-size: 18px;
+  }
+  
+  .sidebar-header p {
+    font-size: 14px;
+    opacity: 0.9;
+  }
+  
+  .sidebar-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;              
+    display: flex;
+    align-items: center;
+    gap: 15px;                    
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    padding: 15px 10px;          
+    border-radius: 10px;
+  }
+  
+  .sidebar-btn img {
+    width: 45px;                 
+    height: 45px;
+  }
+  
+  .sidebar-btn:hover {
+    background-color: rgba(255,255,255,0.15);
+  }
+  
+  .sidebar {
+    gap: 5px;                    
+  }
+
+  .sidebar-btn {
+    text-decoration: none !important;
+  }
+
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página para Celular</title>
+  <link rel="stylesheet" href="css/styleinicio.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <div class="top-bar">
+    <button class="top-btn"><img src="imagenes/iconoperso.png" alt="Inicio">Personalizar</button>
+    <a href="servicios.html"
+    button class="top-btn"><img src="imagenes/iconoservicios.png" alt="Servicios">Servicios</button>
+    </a>
+  <button class="top-btn"><img src="imagenes/iconoperfil.png" alt="Perfil">Mi Perfil</button>
+  </div>
+
+  <!-- Barra de Productos Recomendados -->
+  <div class="recommended-bar">
+    <h2>Productos Recomendados</h2>
+  </div>
+
+  <!-- Contenido de productos -->
+  <div class="content">
+
+    <!-- Cheesecake  -->
+    <div class="product product-img-right">
+      <h3>CHEESECAKE</h3>
+      <table width="100%"><tr><td>
+      <div class="product-text" style="float:left;">
+        <p>Un clásico irresistible que nunca falla. Cheesecake con base crocante, capa cremosa de queso y cobertura de frutas frescas.</p>
+      </div>
+      <td width="5px">
+      <td>
+        <p class="price">15.000</p>
+        <p class="rating">5.0 ⭐</p>
+        <a href="index.html" class="text-button">🛒</a>
+      <td width="5px">
+      <td>
+      <img src="imagenes/cheesecakefres1.png" alt="Cheese Cake" style="float:left;width:80px; height:80px; object-fit:cover; border-radius:10px;">
+      </table>
+    </div>
+
+    <!--Vasitos  -->
+    <div class="product product-img-left">
+      <h3>POSTRE EN VASITO</h3>
+      <table width="100%"><tr><td>
+      <div class="product-text" style="float:left;">
+        <p>Deliciosa selección de postres servidos en vasitos individuales, ideales para eventos, reuniones o simplemente para darte un gusto dulce.</p>
+      </div>
+      <td width="5px">
+      <td>
+        <p class="price">15.000</p>
+        <p class="rating">5.0 ⭐</p>
+        <a href="index.html" class="text-button">🛒</a>
+      <td width="5px">
+      <td>
+      <img src="imagenes/vasitospostre.png" alt="Cheese Cake" style="float:left;width:80px; height:80px; object-fit:cover; border-radius:10px;">
+      </table>
+    </div>
+
+    <!--waffles-->
+    <div class="product product-img-left">
+      <h3>WAFFLES</h3>
+      <table width="100%"><tr><td>
+      <div class="product-text" style="float:left;">
+        <p>Deliciosa selección de postres servidos en vasitos individuales, ideales para eventos, reuniones o simplemente para darte un gusto dulce.</p>
+      </div>
+      <td width="5px">
+      <td>
+        <p class="price">15.000</p>
+        <p class="rating">5.0 ⭐</p>
+        <a href="index.html" class="text-button">🛒</a>
+      <td width="5px">
+      <td>
+      <img src="imagenes/waffles1.png" alt="Cheese Cake" style="float:left;width:80px; height:80px; object-fit:cover; border-radius:10px;">
+      </table>
+    </div>
+
+    <!--flan-->
+    <div class="product product-img-left">
+      <h3>FLAN</h3>
+      <table width="100%"><tr><td>
+      <div class="product-text" style="float:left;">
+        <p>Deliciosa selección de postres servidos en vasitos individuales, ideales para eventos, reuniones o simplemente para darte un gusto dulce.</p>
+      </div>
+      <td width="5px">
+      <td>
+        <p class="price">15.000</p>
+        <p class="rating">5.0 ⭐</p>
+        <a href="index.html" class="text-button">🛒</a>
+      <td width="5px">
+      <td>
+      <img src="imagenes/flan.png" alt="Cheese Cake" style="float:left;width:80px; height:80px; object-fit:cover; border-radius:10px;">
+      </table>
+    </div>
+
+  <!-- Barra inferior -->
+  <div class="bottom-bar">
+    <button class="bottom-btn"><img src="imagenes/iconocasa.png" alt="Inicio"></button>
+    <button class="bottom-btn"><img src="imagenes/iconoestrella.png" alt="Favoritos"></button>
+    <a href="index.html" class="bottom-btn">
+      <img src="imagenes/iconovolver.png" alt="Volver">
+    </a>
+  </div>
+
+  <div id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+      <img src="imagenes/cliente.png" alt="Perfil" class="sidebar-profile">
+      <div>
+        <h3>Jhon Smith</h3>
+        <p>jhonsmith09@gmail.com</p>
+      </div>
+    </div>
+  
+    <button class="sidebar-btn"><img src="imagenes/miscompras.png" alt=""> Mis Compras</button>
+    <button class="sidebar-btn"><img src="imagenes/iconoperfil.png" alt=""> Mi Perfil</button>
+    <button class="sidebar-btn"><img src="imagenes/domicilio.png" alt=""> Domicilio</button>
+    <a href="metodospago.html" class="sidebar-btn">
+      <img src="imagenes/metodospago.png" alt=""> Métodos de Pago
+    </a>
+    <button class="sidebar-btn"><img src="imagenes/contactanos.png" alt=""> Contáctanos</button>
+    <button class="sidebar-btn"><img src="imagenes/curso.png" alt=""> Toma un Curso con Nosotros</button>
+    <button class="sidebar-btn"><img src="imagenes/iconocasa2.png" alt=""> Inicio</button>
+  </div>
+  
+  
+  <script>
+    // Botón de la estrella y panel lateral
+    const starBtn = document.querySelector('.bottom-btn img[alt="Favoritos"]').parentElement;
+    const sidebar = document.getElementById('sidebar');
+  
+    starBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('open');
+    });
+  
+    // Cerrar al hacer clic fuera
+    document.addEventListener('click', (e) => {
+      if (!sidebar.contains(e.target) && !starBtn.contains(e.target)) {
+        sidebar.classList.remove('open');
+      }
+    });
+  </script>
+
+</body>
+</html>

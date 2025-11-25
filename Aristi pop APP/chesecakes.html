@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cheesecakes</title>
+
+  <link rel="stylesheet" href="css/stylecheseecakes.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@300;400;700&family=Kaushan+Script&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Fondo -->
+  <img class="background-img" src="imagenes/fondo2.png" alt="Background">
+
+  <!-- Contenido principal -->
+  <div class="content">
+
+      <!-- Flecha izquierda -->
+      <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+
+      <!-- Tarjeta -->
+      <div class="card">
+          <h2 id="title">cheesecake de fresa</h2>
+
+          <img id="image" class="che-img" src="imagenes/ches1.png" alt="Cheesecake">
+
+          <a href="#" class="ver-btn">...ver...</a>
+      </div>
+
+      <!-- Flecha derecha -->
+      <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+
+  </div>
+
+  <!-- BARRA INFERIOR (IGUAL A BEBIDAS) -->
+  <div class="bottom-bar">
+
+      <a href="inicio.html" class="bottom-btn">
+          <img src="imagenes/iconocasa.png" alt="Inicio">
+      </a>
+
+      <button class="bottom-btn no-bg">
+          <img src="imagenes/iconoestrella.png" alt="Favoritos">
+      </button>
+
+      <a href="javascript:history.back()" class="bottom-btn">
+        <img src="imagenes/iconovolver.png" alt="Volver">
+      </a>
+
+  </div>
+
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <img src="imagenes/cliente.png" alt="Perfil" class="sidebar-profile">
+        <div>
+          <h3>Jhon Smith</h3>
+          <p>jhonsmith09@gmail.com</p>
+        </div>
+      </div>
+
+      <button class="sidebar-btn"><img src="imagenes/miscompras.png"> Mis Compras</button>
+      <button class="sidebar-btn"><img src="imagenes/iconoperfil.png"> Mi Perfil</button>
+      <button class="sidebar-btn"><img src="imagenes/domicilio.png"> Domicilio</button>
+
+      <a href="metodospago.html" class="sidebar-btn">
+        <img src="imagenes/metodospago.png"> Métodos de Pago
+      </a>
+
+      <button class="sidebar-btn"><img src="imagenes/contactanos.png"> Contáctanos</button>
+      <button class="sidebar-btn"><img src="imagenes/curso.png"> Toma un Curso con Nosotros</button>
+  </div>
+
+
+
+  <!-- SCRIPT DE CARRUSEL -->
+  <script>
+      const titles = [
+          "cheesecake de fresa",
+          "cheesecake de morango",
+          "cheesecake de frambuesa"
+      ];
+
+      const images = [
+          "imagenes/ches1.png",
+          "imagenes/ches2.png",
+          "imagenes/ches3.png"
+      ];
+
+      let index = 0;
+
+      function showSlide() {
+          document.getElementById("title").textContent = titles[index];
+          document.getElementById("image").src = images[index];
+      }
+
+      function nextSlide() {
+          index = (index + 1) % images.length;
+          showSlide();
+      }
+
+      function prevSlide() {
+          index = (index - 1 + images.length) % images.length;
+          showSlide();
+      }
+  </script>
+
+
+  <!-- SCRIPT DEL SIDEBAR -->
+  <script>
+    const starBtn = document.querySelector('.bottom-btn img[alt="Favoritos"]').parentElement;
+    const sidebar = document.getElementById('sidebar');
+
+    starBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('open');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!sidebar.contains(e.target) && !starBtn.contains(e.target)) {
+        sidebar.classList.remove('open');
+      }
+    });
+  </script>
+
+</body>
+</html>

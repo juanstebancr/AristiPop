@@ -1,0 +1,191 @@
+*{
+body {
+    background-color: #E9D2AF;
+    margin: 0;
+    font-family: 'Poppins', cursive;
+  }
+  
+  /* ======== CONTENEDOR PRINCIPAL ======== */
+  .pago-container {
+    width: 90%;
+    margin: auto;
+    padding-bottom: 140px;
+    font-family: "Brush Script MT", cursive;
+    color: #4E3826;
+  }
+  
+  /* ======== ENCABEZADO ======== */
+  .pago-header {
+    background-color: #7B593B;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 12px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .pago-header h2 {
+    font-size: 1.5em;
+  }
+  
+  .pago-icon {
+    width: 45px;
+  }
+  
+  /* ======== ITEMS DE PAGO ======== */
+  .pago-item {
+    background-color: #D6B891;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.25);
+  }
+  
+  .pago-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .pago-item p {
+    font-size: 1.4em;
+  }
+  
+  /* ======== TARJETAS ======== */
+  .pago-tarjetas {
+    background-color: #D6B891;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.25);
+  }
+  
+  .pago-tarjetas p {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+  }
+  
+  .tarjetas-row {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+  }
+  
+  .tarjeta-img {
+    width: 80px;
+  }
+  
+  /* ======== BARRA INFERIOR ======== */
+  .bottom-bar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #7B593B;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 0;
+  }
+  
+  .bottom-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .bottom-btn img {
+    width: 44px;
+    height: 44px;
+  }
+  
+  /* ======== SIDEBAR ======== */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 270px;
+    height: calc(100% - 130px);
+    background-color: #7B593B;
+    color: white;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: right 0.3s ease;
+    z-index: 999;
+    overflow-y: auto;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+  }
+  
+  .sidebar.open {
+    right: 0;
+  }
+  
+  .sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 10px;
+  }
+  
+  .sidebar-profile {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+  }
+  
+  .sidebar-header div {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 0;
+    line-height: 1;
+  }
+  
+  .sidebar-header h3 {
+    margin: 0;
+    font-size: 18px;
+  }
+  
+  .sidebar-header p {
+    margin: 2px 0 0 0;
+    font-size: 12px;
+    opacity: 0.85;
+  }
+  
+  .sidebar-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 5px;
+    width: 100%;
+    text-align: left;
+    border-radius: 10px;
+  }
+  
+  .sidebar-btn img {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .sidebar-btn:hover {
+    background-color: rgba(255,255,255,0.15);
+  }
+
+  
+}

@@ -1,0 +1,87 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios</title>
+  <link rel="stylesheet" href="css/styleservicios.css">
+</head>
+<body>
+
+  <!-- Contenedor principal -->
+  <div class="container">
+
+    <div class="header">
+      <img src="imagenes/iconoperso.png" alt="Icono" class="icono">
+      <h1>Personaliza tu pedido</h1>
+    </div>
+
+    <!-- Sección bebida -->
+    <div class="section bebida">
+      <a href="bebidas.html">
+        <img src="imagenes/malteada.png" alt="Bebida" class="img-boton">
+      </a>
+      <h2>Personaliza tu bebida</h2>
+    </div>
+
+    <!-- Sección postre -->
+    <div class="section postre">
+      <a href="postres.html">
+        <img src="imagenes/cheesecake2.png" alt="Postre" class="img-boton">
+      </a>
+      <h2>Personaliza tu postre</h2>
+    </div>
+  </div>
+
+  <!-- Barra inferior -->
+  <div class="bottom-bar">
+    <a href="inicio.html" class="bottom-btn">
+      <img src="imagenes/iconocasa.png" alt="Inicio">
+    </a>
+    <button class="bottom-btn">
+      <img src="imagenes/iconoestrella.png" alt="Favoritos">
+    </button>
+    <a href="javascript:history.back()" class="bottom-btn">
+      <img src="imagenes/iconovolver.png" alt="Volver">
+    </a>
+  </div>
+  
+  <div id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+      <img src="imagenes/cliente.png" alt="Perfil" class="sidebar-profile">
+      <div>
+        <h3>Jhon Smith</h3>
+        <p>jhonsmith09@gmail.com</p>
+      </div>
+    </div>
+  
+    <button class="sidebar-btn"><img src="imagenes/miscompras.png" alt=""> Mis Compras</button>
+    <button class="sidebar-btn"><img src="imagenes/iconoperfil.png" alt=""> Mi Perfil</button>
+    <button class="sidebar-btn"><img src="imagenes/domicilio.png" alt=""> Domicilio</button>
+    <a href="metodospago.html" class="sidebar-btn">
+      <img src="imagenes/metodospago.png" alt=""> Métodos de Pago
+    </a>
+    <button class="sidebar-btn"><img src="imagenes/contactanos.png" alt=""> Contáctanos</button>
+    <button class="sidebar-btn"><img src="imagenes/curso.png" alt=""> Toma un Curso con Nosotros</button>
+    <button class="sidebar-btn"><img src="imagenes/iconocasa2.png" alt=""> Inicio</button>
+  </div>
+
+  <script>
+    // Botón de la estrella
+    const starBtn = document.querySelector('.bottom-btn img[alt="Favoritos"]').parentElement;
+    const sidebar = document.getElementById('sidebar');
+  
+    // Abrir/cerrar sidebar
+    starBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('open');
+    });
+  
+    // Cerrar al hacer clic fuera del sidebar
+    document.addEventListener('click', (e) => {
+      if (!sidebar.contains(e.target) && !starBtn.contains(e.target)) {
+        sidebar.classList.remove('open');
+      }
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bebidas</title>
+  <link rel="stylesheet" href="css/stylemenu.css">
+</head>
+<body>
+
+  <div class="menu">
+    <div class="menu-header">
+      <img src="imagenes/malteada.png" alt="Bebidas" class="menu-img">
+      <h2>Bebidas</h2>
+    </div>
+
+    <button class="menu-item">frappe</button>
+<button class="menu-item">cold brew</button>
+<button class="menu-item">affogato</button>
+<button class="menu-item">capuccino</button>
+<button class="menu-item">latte</button>
+<button class="menu-item">malteadas</button>
+
+  <!-- Barra inferior -->
+  <div class="bottom-bar">
+    <a href="inicio.html" class="bottom-btn"><img src="imagenes/iconocasa.png" alt="Inicio"></a>
+    <button class="bottom-btn no-bg"><img src="imagenes/iconoestrella.png" alt="Favoritos"></button>
+    <a href="javascript:history.back()" class="bottom-btn">
+      <img src="imagenes/iconovolver.png" alt="Volver">
+    </a>
+  </div>
+
+  <div id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+      <img src="imagenes/cliente.png" alt="Perfil" class="sidebar-profile">
+      <div>
+        <h3>Jhon Smith</h3>
+        <p>jhonsmith09@gmail.com</p>
+      </div>
+    </div>
+  
+    <button class="sidebar-btn"><img src="imagenes/miscompras.png" alt=""> Mis Compras</button>
+    <button class="sidebar-btn"><img src="imagenes/iconoperfil.png" alt=""> Mi Perfil</button>
+    <button class="sidebar-btn"><img src="imagenes/domicilio.png" alt=""> Domicilio</button>
+    <a href="metodospago.html" class="sidebar-btn">
+      <img src="imagenes/metodospago.png" alt=""> Métodos de Pago
+    </a>
+    <button class="sidebar-btn"><img src="imagenes/contactanos.png" alt=""> Contáctanos</button>
+    <button class="sidebar-btn"><img src="imagenes/curso.png" alt=""> Toma un Curso con Nosotros</button>
+    <button class="sidebar-btn"><img src="imagenes/iconocasa2.png" alt=""> Inicio</button>
+  </div>
+  
+  <!-- SCRIPT PARA ABRIR/CERRAR EL SIDEBAR -->
+  <script>
+    const starBtn = document.querySelector('.bottom-btn img[alt="Favoritos"]').parentElement;
+    const sidebar = document.getElementById('sidebar');
+  
+    starBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('open');
+    });
+  
+    document.addEventListener('click', (e) => {
+      if (!sidebar.contains(e.target) && !starBtn.contains(e.target)) {
+        sidebar.classList.remove('open');
+      }
+    });
+  </script>
+
+</body>
+</html>
